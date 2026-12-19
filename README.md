@@ -1,10 +1,10 @@
-Britain's trains are no more punctual than they were before Covid, and they are cancelled more often. In the year to November 2026, 65% of station stops were reached on time to the minute, against 65% in 2019-20 and a brief high of 80% in 2020-21, when timetables were cut; 4.0% of trains were cancelled, against 3.4% in 2019-20. This dataset gives punctuality and cancellations for every passenger operator and for Great Britain as a whole, every four-week rail period, from the Office of Rail and Road.
+Britain's trains are no more punctual than they were before Covid, and they are cancelled more often. In the year to November 2026, 65% of station stops were reached on time to the minute, level with 2019-20 and the 62-64% of 2015-19, after a brief high of 80% in 2020-21, when timetables were cut, and a slide from 67-68% in 2022-25. 4.0% of trains were cancelled (counting part cancellations as half), against 3.4% in 2019-20. This dataset gives punctuality and cancellations for every passenger operator and for Great Britain as a whole, every four-week rail period, from the Office of Rail and Road.
 
 ## What stands out
 
 - **Long-distance operators are the least punctual.** Over the year to November 2026, Avanti West Coast reached 36% of stops on time, Grand Central 41% and CrossCountry 42%; Greater Anglia (78%), the Elizabeth line (77%) and Heathrow Express (75%) did best.
 - **CrossCountry and Avanti cancel most**: 8.6% and 7.3% of trains, against 1.5% for Hull Trains and 1.8% for Chiltern.
-- **Almost every stop is within 15 minutes**: 98% across the network, so most delays are short; 83% of stops are within 3 minutes.
+- **Almost every stop is within 15 minutes**: 98% across the network over the year, so most delays are short; 83% of stops are within 3 minutes.
 
 ## Data
 
