@@ -275,10 +275,7 @@
             "field": "t",
             "type": "quantitative",
             "scale": {
-              "domain": [
-                2015,
-                2027
-              ]
+              "domainMin": 2015
             },
             "axis": {
               "title": null,
