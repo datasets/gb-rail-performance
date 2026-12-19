@@ -1,7 +1,7 @@
 {
   "name": "gb-rail-performance",
   "title": "Britain's Train Punctuality and Cancellations by Operator, Every Four Weeks since 2014",
-  "description": "How punctual and how reliable Britain's passenger trains are, for each operator and the whole network, every four-week rail period since 2014 (cancellations since 2019). In the year to November 2026, 65% of station stops were on time to the minute, no better than before Covid, and 4.0% of trains were cancelled (part cancellations counting half), against 3.4% in 2019-20. Avanti West Coast was the least punctual operator (36% on time) and CrossCountry cancelled most (8.6%). From the Office of Rail and Road.",
+  "description": "Britain's trains are no more punctual than before Covid: in the year to November 2026, 65% of station stops were on time to the minute and 4.0% of trains were cancelled (part cancellations counting half), against 3.4% in 2019-20; Avanti West Coast was the least punctual operator (36% on time) and CrossCountry cancelled most (8.6%). Punctuality and cancellations for each operator and the whole network, every four-week rail period since 2014 (cancellations since 2019), from the Office of Rail and Road.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -268,7 +268,7 @@
         "mark": {
           "type": "line",
           "strokeWidth": 2,
-          "color": "#1d4ed8"
+          "color": "#111827"
         },
         "encoding": {
           "x": {
